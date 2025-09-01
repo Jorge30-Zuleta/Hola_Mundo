@@ -1,0 +1,14 @@
+# Defino una clase
+class Mensaje:
+    def __init__(self, texto):
+        self.texto = texto  # atributo del objeto
+    
+    def mostrar(self):
+        print(self.texto)  # método que imprime el texto
+
+
+# Crear un objeto de la clase Mensaje
+saludo = Mensaje("Hola mundo")
+
+# Llamar al método del objeto
+saludo.mostrar()
